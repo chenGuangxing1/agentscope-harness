@@ -1,0 +1,4 @@
+spring:
+  application:
+    name: AgentScope-harness
+  port: 8080
