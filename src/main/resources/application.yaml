@@ -1,4 +1,9 @@
 spring:
   application:
     name: AgentScope-harness
+
+server:
   port: 8080
+
+deepseek:
+  api-key: ${DEEPSEEK_API_KEY:sk-1a8b26398cfa4a14bae4eb4e76b80682}
